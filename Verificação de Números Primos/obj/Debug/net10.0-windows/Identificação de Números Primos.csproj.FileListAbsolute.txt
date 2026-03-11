@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\bin\Debug\net10.0-windows\Identificação de Números Primos.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\bin\Debug\net10.0-windows\Identificação de Números Primos.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\bin\Debug\net10.0-windows\Identificação de Números Primos.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\bin\Debug\net10.0-windows\Identificação de Números Primos.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\bin\Debug\net10.0-windows\Identificação de Números Primos.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\refint\Identificação de Números Primos.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\Identificação de Números Primos.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Identificação de Números Primos\obj\Debug\net10.0-windows\ref\Identificação de Números Primos.dll
